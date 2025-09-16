@@ -1,8 +1,8 @@
-import { BootstrapContext, bootstrapApplication } from '@angular/platform-browser';
-import { App } from './app/app';
-import { config } from './app/app.config.server';
+import { bootstrapApplication } from '@angular/platform-browser';
+import { AppComponent } from './app/app';
+import { config as appServerConfig } from './app/app.config.server';
 
-const bootstrap = (context: BootstrapContext) =>
-    bootstrapApplication(App, config, context);
-
-export default bootstrap;
+// 👇 tipar el context como any (o unknown) para evitar error TS
+export default function bootstrap(context: any) {
+  return bootstrapApplication(AppComponent, appServerConfig, context);
+}
