@@ -3,7 +3,7 @@ import { CommonModule, DecimalPipe, NgIf, NgFor } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { NavbarComponent } from '../../components/navbar/navbar';
 import { CartItem } from '../../models/cart-item';
-import { CartService } from '../../services/cart';  // <-- ajusta al nombre real
+import { CartService } from '../../services/cart'; 
 
 @Component({
   selector: 'app-cart',
