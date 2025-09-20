@@ -1,6 +1,6 @@
 .nav {
   display: flex; justify-content: space-between; align-items: center;
-  padding: 12px 16px; border-bottom: 1px solid #eee; background: #fff;
+  padding: 12px 16px; border-bottom: 1px solid #eee; background: #d57b7b;
   position: sticky; top: 0; z-index: 10;
 }
 .brand { font-weight: 700; text-decoration: none; color: #222; }

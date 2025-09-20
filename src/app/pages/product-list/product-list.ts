@@ -2,8 +2,8 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule, DecimalPipe, NgIf, NgFor } from '@angular/common';
 import { NavbarComponent } from '../../components/navbar/navbar';
 import { Product } from '../../models/product';
-import { ProductService } from '../../services/product';   // <-- ajusta al nombre real
-import { CartService } from '../../services/cart';    // <-- ajusta al nombre real
+import { ProductService } from '../../services/product';  
+import { CartService } from '../../services/cart';    
 
 @Component({
   selector: 'app-product-list',
